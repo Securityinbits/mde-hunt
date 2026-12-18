@@ -1,0 +1,16 @@
+# Secrets and your environment: never commit
+.env
+.env.*
+!.env.example
+.envrc
+LOCAL.md
+.leak-patterns
+
+# Query output can hold tenant data
+results/
+
+# Local scratch
+*.local
+*.kql.local
+__pycache__/
+.pytest_cache/
